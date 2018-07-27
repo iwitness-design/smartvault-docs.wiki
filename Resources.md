@@ -10,9 +10,9 @@
 
 ![Resource](https://user-images.githubusercontent.com/28742053/43295177-305fbce0-90f8-11e8-9868-bc11a7642c53.png)
 
-2. Enter your title just as you would for anything else. Use the Editor box to input the copy you would like to be visible below the featured image.
+2. Enter your title just as you would for anything else. The copy in the editor (if an existing page) can stay the same. You'll have the opportunity to add a Title and Excerpt later.
 
-![Resource Title and Editor](https://user-images.githubusercontent.com/28742053/43298968-3d99a4a6-910d-11e8-85f3-1075417f7fef.png)
+![Resource Title and Editor](https://user-images.githubusercontent.com/28742053/43303248-c30cf99c-9123-11e8-9fde-391cf40e4699.png)
 
 3. Select the Resource Type(s) this resource falls under. If you don't see the Resource Type you need, you can create a new Resource by clicking on the blue "Add New Resource Type" at the bottom of the Resource Types box.
 
