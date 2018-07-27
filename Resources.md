@@ -2,31 +2,40 @@
 
 ## A finished resource will look something like this:
 
+[https://user-images.githubusercontent.com/28742053/43300194-a4407ca2-9112-11e8-99dd-761d50c8f3fd.png](Resource page)
 (The text in red specifies what section in the WordPress backend you will enter information on when creating or editing a resource).
 
 ## Let's get started, shall we?
 Find the Resources menu item in the Dashboard and click "Add Resource" or select the Resource you would like to edit. In this case, we'll select the eBook "App Survival Guide: Step-by-step guide to surviving the bookkeeping app jungle"
 
-Image
+![Resource](https://user-images.githubusercontent.com/28742053/43295177-305fbce0-90f8-11e8-9868-bc11a7642c53.png)
 
 Enter your title just as you would for anything else. Use the Editor box to input the copy you would like to be visible below the featured image.
 
-Integration Title and Editor
+![Resource Title and Editor](https://user-images.githubusercontent.com/28742053/43298968-3d99a4a6-910d-11e8-85f3-1075417f7fef.png)
 
-Select the Category/Categories this resource falls under. If you don't see the Category you need, you can create a new Category by typing it into the blue box on the bottom of the Resource Categories box and press "Enter."
-Integration Categories
+Select the Resource Type(s) this resource falls under. If you don't see the Resource Type you need, you can create a new Resource by clicking on the blue "Add New Resource Type" at the bottom of the Resource Types box.
+
+![Resource Types](https://user-images.githubusercontent.com/28742053/43298989-54f2cf7e-910d-11e8-8ba6-af0497f8ceec.png)
 
 Next, add or edit your Featured Image.
-Integrations Featured Image
 
-Scroll down the page and you'll see the "Integration content fields." This is where you'll enter your Call-to-action link and Call-to-action text. Keep scrolling down and you will be able to include your Company Name (which shows up under the Title) and Short Description.
-If there is anything in the "YouTube or image URL to demo" you will want to cut and paste that into the "Modal Images & Videos" section (see #6.)
+![Resources Featured image](https://user-images.githubusercontent.com/28742053/43299004-6e908d9a-910d-11e8-8b2a-c4d34110a5de.png)
 
-Integration content fields
+Scroll down past the Yoast SEO section and you'll see the "General content fields" section. Type the title of the resource (if different than the title of the Resource post) here. You may want to give it a short name if the title of the Resource is long. This makes it clear to the user what the Resource is about but also leaves room for a Description/Excerpt (more on this next).
 
-Add any Images or Videos you would like to add to the Modal. These will show up on the bottom of the modal. Click the + sign to add additional URLs and/or images. If you add more than 3 images or videos, a slider will automatically be created for the user to browse through.
-Don't forget to take the URL from the "YouTube or image URL to demo" section (if present) and paste it in this section.
+![General content fields](https://user-images.githubusercontent.com/28742053/43299383-d8e0fae4-910e-11e8-8ee3-15c845b6a9ef.png)
 
-Adding Images or Videos to the Integration Modal
+Keep scrolling until you get to the "Resource content fields." This is where you'll check boxes to indicate if this resource is to be a Featured Resource and/or a Trending Resource.  
+
+![Resource content fields](https://user-images.githubusercontent.com/28742053/43299405-ea1b6ede-910e-11e8-8730-2bc6b7cfcd14.png)
+
+Just below this, enter the copy into the "Excerpt" field. Please keep it short and sweet so everything is visible to the user on the Resources page.
+
+![Title vs Short name](https://user-images.githubusercontent.com/28742053/43300001-b171e880-9111-11e8-92a3-6d20463b7895.png)
+
+As you would with any other page or post, don't forget to add your Focus Keyword in the Yoast section for SEO purposes.
+
+Update your page... 
 
 ## And that's it!
