@@ -25,7 +25,7 @@
 5. Scroll down the page and you'll see the "Integration content fields." This is where you'll enter your
 Call-to-action link and Call-to-action text. Keep scrolling down and you will be able to include your Company Name (which shows up under the Title) and Short Description. 
 
-* The Short Description is not visible on this modal, but still requires copy as it will be featured in another module. For more information, see Key Integrations. 
+* The Short Description is not visible on this modal, but still requires copy as it will be featured in another module. For more information, see [Key Integrations](https://github.com/iwitness-design/smartvault-docs/wiki/Key-Integrations). 
 
 * If there is anything in the "YouTube or image URL to demo" you will want to cut and paste that into the "Modal Images & Videos" section (see #6.)
 
