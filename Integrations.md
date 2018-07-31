@@ -2,7 +2,7 @@
 
 ## A finished modal will look something like this:
 (The text in red specifies what section in the WordPress backend you will enter information on when creating or editing an integration.)
-![Quickbooks Modal](https://user-images.githubusercontent.com/28742053/43116663-afdcfc7c-8ebd-11e8-94c3-327b00f4ad91.png)
+![Quickbooks Integration modal](https://user-images.githubusercontent.com/28742053/43438485-45149fae-9443-11e8-9a38-c491f841ea03.png)
 
 ## Let's get started, shall we?
 
@@ -23,9 +23,11 @@
 ![Integrations Featured Image](https://user-images.githubusercontent.com/28742053/43116188-517c9d9c-8ebb-11e8-98ad-a234f2c9a8a2.png)
 
 5. Scroll down the page and you'll see the "Integration content fields." This is where you'll enter your
-Call-to-action link and Call-to-action text. Keep scrolling down and you will be able to include your Company Name (which shows up under the Title) and Short Description.
+Call-to-action link and Call-to-action text. Keep scrolling down and you will be able to include your Company Name (which shows up under the Title) and Short Description. 
 
-If there is anything in the "YouTube or image URL to demo" you will want to cut and paste that into the "Modal Images & Videos" section (see #6.)
+* The Short Description is not visible on this modal, but still requires copy as it will be featured in another module. For more information, see Key Integrations. 
+
+* If there is anything in the "YouTube or image URL to demo" you will want to cut and paste that into the "Modal Images & Videos" section (see #6.)
 
 ![Integration content fields](https://user-images.githubusercontent.com/28742053/43116208-6a7f6d2e-8ebb-11e8-8c71-546cf6d2662b.png)
 
@@ -34,6 +36,10 @@ If there is anything in the "YouTube or image URL to demo" you will want to cut 
 Don't forget to take the URL from the "YouTube or image URL to demo" section (if present) and paste it in this section.
 
 ![Adding Images or Videos to the Integration Modal](https://user-images.githubusercontent.com/28742053/43116257-99ef9822-8ebb-11e8-9cbe-99d460e602db.png)
+
+7. Just below Modal Image & Videos, you will see the Excerpt field. Keep it short as sweet as space in the modal is limited.
+
+![Integration Excerpt](https://user-images.githubusercontent.com/28742053/43438498-5bbe8896-9443-11e8-8b2f-cd9721ac99b7.png)
 
 ## And that's it!
 
