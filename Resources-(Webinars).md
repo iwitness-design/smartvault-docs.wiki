@@ -30,6 +30,7 @@ drop-down list.
 
 Start by clicking the blue "Add row" button and then inputting the Date, time, and any other details you would like to provide under the "Date Text" field. Input the Redirect URL to the right. 
 Click "Add Row" to create as many Webinar dates as you need.
+** Please make sure the first row says "Select a date" so it will match the approved design. No need to input a redirect URL for this row. Continue adding rows for all your other dates.
 
 ![Inputting Multi-Date Form information](https://user-images.githubusercontent.com/28742053/44598097-bfcadf00-a786-11e8-9af8-8f8a0b78c18f.png)
 
