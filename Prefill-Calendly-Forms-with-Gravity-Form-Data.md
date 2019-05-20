@@ -26,5 +26,5 @@ The first part is determining the field name we need from Calendly. We can do th
 
 Then you would just repeat this for any field you want to prefill on the Calendly form. The shortcode is dynamic and will look for the correct data based on the field map you provide it.
 
-You will want to be careful with the URL parameters if they include spaces. You fill notice this if it looks like `First%20Name` - the `%20` is the browser replacing the space. If this is the case for one of your parameters then you can just replace the `%20` with an underscore when you are mapping it like this: `first_name="First_Name"` and that should do the trick.
+You will want to be careful with the URL parameters if they include spaces. You will notice this if it looks like `First%20Name` - the `%20` is the browser replacing the space. If this is the case for one of your parameters then you can just replace the `%20` with an underscore when you are mapping it like this: `first_name="First_Name"` and that should do the trick.
 
