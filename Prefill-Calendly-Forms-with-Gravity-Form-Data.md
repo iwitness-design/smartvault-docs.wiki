@@ -18,7 +18,7 @@ This will output the iframe for Calendly and you don't need to do anything furth
 
 We will use the following image for the next part of this description.
 
-![Mapping Fields](https://www.screencast.com/t/8t5ufS7a)
+[[https://www.screencast.com/t/8t5ufS7a|alt=Mapping Fields]]
 
 The first part is determining the field name we need from Calendly. We can do this by inspecting the field in the browser and looking at it's `name` attribute. This can be seen on the lower side of the image in the red square. Second, we need to know the name of the query parameter that Gravity Forms is passing to the page. We can see this in the upper part of the image in the blue box. The final piece is to tell the iframe what data we are using for which field. So using the image again, if we want to prefill the `First Name` field of the Calendly form then it would look something like this:
 
