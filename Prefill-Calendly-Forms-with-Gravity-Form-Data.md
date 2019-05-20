@@ -18,3 +18,13 @@ This will output the iframe for Calendly and you don't need to do anything furth
 
 We will use the following image for the next part of this description.
 
+[image here]
+
+The first part is determining the field name we need from Calendly. We can do this by inspecting the field in the browser and looking at it's `name` attribute. This can be seen on the lower side of the image in the red square. Second, we need to know the name of the query parameter that Gravity Forms is passing to the page. We can see this in the upper part of the image in the blue box. The final piece is to tell the iframe what data we are using for which field. So using the image again, if we want to prefill the `First Name` field of the Calendly form then it would look something like this:
+
+`[sv-calendly url="calendly.com/some-calendar-id" first_name="firstName"]`
+
+Then you would just repeat this for any field you want to prefill on the Calendly form. The shortcode is dynamic and will look for the correct data based on the field map you provide it.
+
+You will want to be careful with the URL parameters if they include spaces. You fill notice this if it looks like `First%20Name` - the `%20` is the browser replacing the space. If this is the case for one of your parameters then you can just replace the `%20` with an underscore when you are mapping it like this: `first_name="First_Name"` and that should do the trick.
+
