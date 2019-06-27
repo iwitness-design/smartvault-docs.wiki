@@ -31,4 +31,59 @@ After clicking on `Add Image` you should see a familiar interface. This next par
 
 ![save image widget](https://user-images.githubusercontent.com/2645164/60298817-91f38100-98e8-11e9-9a2b-64942e4ee54c.png)
 
+That is all that is needed to get the image added to the navigation from the backend.
 
+### Frontend
+
+Now that you have added the image the final task is to get the CSS loading properly so the main navigation is still aligned properly. Luckily, all the code is in place already and can be easily toggled on or off by using a CSS comment. THis section of the documentation will outline the steps needed to make this happen.
+
+First, go to the frontend of the site and click on the `Customize` admin menu item (must be logged in to view this). After the panel opens head to the `Additional CSS` section by clicking on the item.
+
+![customize menu](https://user-images.githubusercontent.com/2645164/60298827-9324ae00-98e8-11e9-8e9c-879e20a72eb0.png)
+
+![additional css](https://user-images.githubusercontent.com/2645164/60298825-928c1780-98e8-11e9-83aa-86b5546301f5.png)
+
+Inside of this panel, you will now see some code. Don't panic! The CSS we need is (at the time of this writing) on lines 32-67. Depending on the current setup this may look a bit different, but the code is all the same. In order to understand the next step, we need to talk a bit about what a comment is in CSS. 
+
+We can use a few special characters in CSS to essentially "hide" some code. It tells the web browser not to execute it. We do this by wrapping whatever code we don't want to show in these: `/* */`
+
+It really is that simple. So to follow along with our example the complete code, uncommented, would look like this:
+
+```
+@media (max-width: 1023px) {
+	.main-nav .widget_media_image {
+		display: none !important;
+	}
+}
+.main-nav .widget_media_image {
+	width: 0;
+	position: relative;
+}
+
+.main-nav .widget_media_image img {
+	position: absolute;
+	height: 100% !important;
+	width: auto;
+}
+
+.main-nav--features .widget_media_image {
+	padding-right: 283px;
+}
+.main-nav--features > .sub-menu {
+		left: -31rem;
+}
+
+.main-nav--solutions .widget_media_image {
+	padding-right: 253px;
+}
+.main-nav--solutions > .sub-menu {
+	left: -28rem;
+}
+
+.main-nav--resources .widget_media_image {
+	padding-right: 214px;
+}
+.main-nav--resources > .sub-menu {
+	right: -11rem;
+}
+``` 
