@@ -5,7 +5,7 @@ This document will explain how to add and remove the hero image from the main na
 ## Adding An Image
 
 ###  Backend
-The first step is to log in to the WordPress backend and head to the widgets are.
+The first step is to log in to the WordPress backend and head to the widgets area.
 
  ![WordPress Widgets Menu](https://user-images.githubusercontent.com/2645164/60298818-91f38100-98e8-11e9-9917-0d38c04fce09.png)
 
