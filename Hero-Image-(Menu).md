@@ -134,7 +134,7 @@ You probably will notice some of these have a suffix like `--solutions`. These t
 
 You will see we add a `/*` before the `.main-nav--solutions` section which tells us we are opening the comment. After the end of it all we add the matching `*/` which will close the comment. Everything in between those will not be rendered.
 
-You might be curious about the code at the very top if:
+You might be curious about the code at the very top:
 ```
 @media (max-width: 1023px) {
 	.main-nav .widget_media_image {
