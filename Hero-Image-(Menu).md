@@ -45,7 +45,7 @@ First, go to the frontend of the site and click on the `Customize` admin menu it
 
 Inside of this panel, you will now see some code. Don't panic! The CSS we need is (at the time of this writing) on lines 32-67. Depending on the current setup this may look a bit different, but the code is all the same. In order to understand the next step, we need to talk a bit about what a comment is in CSS. 
 
-We can use a few special characters in CSS to essentially "hide" some code. It tells the web browser not to execute it. We do this by wrapping whatever code we don't want to show in these: `/* */`
+We can use a few special characters in CSS to essentially "hide" some code. It tells the web browser not to execute it. We do this by wrapping whatever code we don't want to show in these: `/* */` Everything in between these will not render to the browser! Please also see some important notes later on regarding these.
 
 It really is that simple. So to follow along with our example the complete code, uncommented, would look like this:
 
@@ -87,3 +87,116 @@ It really is that simple. So to follow along with our example the complete code,
 	right: -11rem;
 }
 ``` 
+
+You probably will notice some of these have a suffix like `--solutions`. These tell us which portion of the navigation those styles are affecting. So if we want to enable only the `Features` styles since we are only adding an image there then we would need to make sure that section is uncommented and put comments around everything else. It would look like this:
+
+```
+@media (max-width: 1023px) {
+	.main-nav .widget_media_image {
+		display: none !important;
+	}
+}
+.main-nav .widget_media_image {
+	width: 0;
+	position: relative;
+}
+
+.main-nav .widget_media_image img {
+	position: absolute;
+	height: 100% !important;
+	width: auto;
+}
+
+.main-nav--features .widget_media_image {
+	padding-right: 283px;
+}
+.main-nav--features > .sub-menu {
+		left: -31rem;
+}
+/*
+.main-nav--solutions .widget_media_image {
+	padding-right: 253px;
+}
+.main-nav--solutions > .sub-menu {
+	left: -28rem;
+}
+
+.main-nav--resources .widget_media_image {
+	padding-right: 214px;
+}
+.main-nav--resources > .sub-menu {
+	right: -11rem;
+}
+*/
+```
+
+You will see we add a `/*` before the `.main-nav--solutions` section which tells us we are opening the comment. After the end of it all we add the matching `*/` which will close the comment. Everything in between those will not be rendered.
+
+You might be curious about the code at the very top if:
+```
+@media (max-width: 1023px) {
+	.main-nav .widget_media_image {
+		display: none !important;
+	}
+}
+.main-nav .widget_media_image {
+	width: 0;
+	position: relative;
+}
+
+.main-nav .widget_media_image img {
+	position: absolute;
+	height: 100% !important;
+	width: auto;
+}
+```
+These are some general styles that need to be enabled if any of the sections have a hero image, so we will need them if we add a hero image to any section. After you make the CSS changes you can test it out before saving to make sure that it worked correctly. After it looks ok then you can just click the publish button.
+
+## Removing an image
+
+In order to remove an image you just need to delete the widget out of the widget area and then comment out all of the CSS in the customizer (please see important notes about that below).
+
+## Other
+
+**Important Notes** about the comments in CSS. You cannot use the opening `/*` or closing `*/` within another comment. So you will need to make sure to remove any extras and only do it around the sections you need. One tricky example would be if you want to add an image to `Features` and `Resources` but not on `Solutions`. It would look like this:
+
+```
+@media (max-width: 1023px) {
+	.main-nav .widget_media_image {
+		display: none !important;
+	}
+}
+.main-nav .widget_media_image {
+	width: 0;
+	position: relative;
+}
+
+.main-nav .widget_media_image img {
+	position: absolute;
+	height: 100% !important;
+	width: auto;
+}
+
+.main-nav--features .widget_media_image {
+	padding-right: 283px;
+}
+.main-nav--features > .sub-menu {
+		left: -31rem;
+}
+/*
+.main-nav--solutions .widget_media_image {
+	padding-right: 253px;
+}
+.main-nav--solutions > .sub-menu {
+	left: -28rem;
+}
+*/
+.main-nav--resources .widget_media_image {
+	padding-right: 214px;
+}
+.main-nav--resources > .sub-menu {
+	right: -11rem;
+}
+```
+
+This is all fine except that if you want to now remove the images you would go back in to comment the code out and you would run into issues if you just added an opening `/*` before line 32 and a closing `*/` after line 67. This would cause problems because now you have the other opening and closing `/* */` nested inside and this will break things. So just be sure to remove any `/* */` before wrapping large sections.
