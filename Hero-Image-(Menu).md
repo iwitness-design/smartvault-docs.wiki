@@ -35,7 +35,7 @@ That is all that is needed to get the image added to the navigation from the bac
 
 ### Frontend
 
-Now that you have added the image the final task is to get the CSS loading properly so the main navigation is still aligned properly. Luckily, all the code is in place already and can be easily toggled on or off by using a CSS comment. THis section of the documentation will outline the steps needed to make this happen.
+Now that you have added the image the final task is to get the CSS loading properly so the main navigation is still aligned properly. Luckily, all the code is in place already and can be easily toggled on or off by using a CSS comment. This section of the documentation will outline the steps needed to make this happen.
 
 First, go to the frontend of the site and click on the `Customize` admin menu item (must be logged in to view this). After the panel opens head to the `Additional CSS` section by clicking on the item.
 
