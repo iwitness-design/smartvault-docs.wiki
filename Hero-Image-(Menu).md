@@ -45,6 +45,8 @@ First, go to the frontend of the site and click on the `Customize` admin menu it
 
 Inside of this panel, you will now see some code. Don't panic! The CSS we need is (at the time of this writing) on lines 32-67. Depending on the current setup this may look a bit different, but the code is all the same. In order to understand the next step, we need to talk a bit about what a comment is in CSS. 
 
+![css](https://user-images.githubusercontent.com/2645164/60298826-928c1780-98e8-11e9-8755-105ed3266cd2.png)
+
 We can use a few special characters in CSS to essentially "hide" some code. It tells the web browser not to execute it. We do this by wrapping whatever code we don't want to show in these: `/* */` Everything in between these will not render to the browser! Please also see some important notes later on regarding these.
 
 It really is that simple. So to follow along with our example the complete code, uncommented, would look like this:
